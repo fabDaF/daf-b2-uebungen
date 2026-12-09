@@ -42,7 +42,7 @@ SIT = [
     {'s': 'In der Präsentation war ein Tippfehler im Titel. Alle haben ihn sofort gesehen.', 'ok': 90},
     {'s': 'Früher war Tom mein bester Freund. Heute weiß ich nicht einmal, wo er wohnt.', 'ok': 4},
     {'s': 'Er hat seit Jahren denselben Plan: ein Haus am Meer. Er spart jeden Euro dafür.', 'ok': 59},
-    {'s': 'Nach drei Wochen Regen und Kälte: Ich habe genug vom Wetter!', 'ok': 16},
+    {'s': 'Nach drei Wochen Regen und Kälte: Ich habe genug von dem Wetter!', 'ok': 16},
 ]
 JETZT = [
     'Wovon haben Sie im Moment <b>die Nase voll</b>?',
