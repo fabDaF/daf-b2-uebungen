@@ -152,9 +152,9 @@ GR_CHIPS = [
 GR_HINTS = ['Präposition', 'Artikel']
 GR_UMFORM = [
     ('Sie will unbedingt nach Japan ziehen.', 'Sie hat es sich', 'in', '', 'den', 'Kopf gesetzt, nach Japan zu ziehen.'),
-    ('Wir beobachten die Preise weiter.', 'Wir', 'behalten', 'die Preise', 'im', 'Auge.'),
+    ('Wir beobachten die Preise weiter.', 'Wir', 'behalten', 'die Preise', 'im', 'Auge.', 'Verb', 'Präposition + Artikel'),
     ('Nach der Schule hatten wir keinen Kontakt mehr.', 'Nach der Schule haben wir uns', 'aus', '', 'den', 'Augen verloren.'),
-    ('Der Fehler fällt sofort auf.', 'Der Fehler', 'springt', 'sofort', 'ins', 'Auge.'),
+    ('Der Fehler fällt sofort auf.', 'Der Fehler', 'springt', 'sofort', 'ins', 'Auge.', 'Verb', 'Präposition + Artikel'),
     ('Mit seiner Firma hatte er keinen Erfolg.', 'Mit seiner Firma ist er', 'auf', '', 'die', 'Nase gefallen.'),
     ('Seine Bemerkung hat sie gekränkt.', 'Seine Bemerkung hat sie', 'vor', '', 'den', 'Kopf gestoßen.'),
     ('Der Händler hat uns getäuscht.', 'Der Händler hat uns', 'an', '', 'der', 'Nase herumgeführt.'),

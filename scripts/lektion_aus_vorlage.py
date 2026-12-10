@@ -31,7 +31,7 @@ Inhaltsdatei — Pflichtfelder (siehe Beispiel):
   SATZBAU [10 Sätze, Satzanfang klein außer Nomen], WORTSCHATZ [('n',en,art,de,plural)
   | ('p'|'a',en,de)], AUFGABEN [5 × (titel, frage)], GR_H2, GR_REGEL_HTML (gr-karte-
   Blöcke), GR_ZONEN [4 Spaltentitel], GR_KASTEN, GR_CHIPS [(text, gz-a..gz-d)],
-  GR_HINTS [2], GR_UMFORM [8 × (vor, pre, a1, mid, a2, post)] — beide Lücken müssen
+  GR_HINTS [2], GR_UMFORM [8 × (vor, pre, a1, mid, a2, post[, h1, h2])] — h1/h2 = Feld-Beschriftung dieser Zeile, wenn GR_HINTS nicht passt (z. B. Verb statt Präposition) — beide Lücken müssen
   echte Grammatik prüfen, nie bloß ein Wort aus 'vor' abschreiben.
 """
 import re, json, sys, html, importlib.util
@@ -98,7 +98,7 @@ def main(vorlage, inhalt, bilder, ziel):
     t = var('AUFGABEN', J([{'nr': n + 1, 'titel': a, 'frage': b} for n, (a, b) in enumerate(c.AUFGABEN)]), t)
     t = var('GR_CHIPS', J([{'w': w, 'z': z} for w, z in c.GR_CHIPS]), t)
     t = put(one(r'var GR_HINTS = (\[[^\]]*\]);', t), 1, json.dumps(c.GR_HINTS, ensure_ascii=False), t)
-    t = var('GR_UMFORM', J([dict(zip(['vor', 'pre', 'a1', 'mid', 'a2', 'post'], u)) for u in c.GR_UMFORM]), t)
+    t = var('GR_UMFORM', J([dict(zip(['vor', 'pre', 'a1', 'mid', 'a2', 'post', 'h1', 'h2'], u)) for u in c.GR_UMFORM]), t)
     t = put(one(r"var SCHREIB_NIVEAU = '([^']*)';", t), 1, c.NIVEAU, t)
     t = put(one(r"var SCHREIB_CODE   = '([^']*)';", t), 1, c.CODE, t)
     sp = []
