@@ -6,14 +6,14 @@ SUBTITLE = 'B2 – Redewendungen · Teil 1 von 9'
 EMOJI = '🧠'
 QUELLE = 'Auswahl der Redewendungen: „Die 100 wichtigsten Redewendungen“ (fabDaF), nach dem Phraseologischen Optimum (Hallsteinsdóttir/Šajánková/Quasthoff 2006) und Duden 11. Die Geschichte ist für diese Lektion geschrieben.'
 BANNERS = [  # Vorentlastung, Lesetext, Genus, Lückentext, Verständnis, Satzbau, Wortschatz, Schreibwerkstatt
-    ('b_entdecken', 'Kopf mit Gedankenblasen'),
-    ('b_lese', 'Ein kleines Café mit großem Fenster'),
-    ('b_genus', 'Gesicht mit Augen, Nase und Mund'),
-    ('b_luecke', 'Zwei Sprechblasen'),
+    ('b_entdecken', 'Leeres Notizbuch mit Stift'),
+    ('b_lese', 'Café-Fenster mit zwei Kaffeebechern'),
+    ('b_genus', 'Ein Auge in Nahaufnahme'),
+    ('b_luecke', 'Zwei Freunde im Gespräch im Café'),
     ('b_verst', 'Lupe über einem Text'),
     ('b_satzbau', 'Bausteine mit Buchstaben'),
     ('b_wort', 'Karteikarten'),
-    ('b_schreiben', 'Hand mit Stift über einem Notizbuch'),
+    ('b_schreiben', 'Hand mit Füller über einem Notizbuch'),
 ]
 LESE_TITLE = 'Maras Café'
 
