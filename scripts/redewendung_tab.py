@@ -158,7 +158,14 @@ h = h[:ziel.end()] + '\n    <div class="nav-btn" onclick="showSection(0)"><span 
 zaehler = iter(range(1000))
 h = re.sub(r'(<div class="nav-btn[^"]*" onclick="showSection\()\d+(\)">)', lambda mm: mm.group(1) + str(next(zaehler)) + mm.group(2), h)
 # 3. CSS + JS
-i = h.index('</head>'); h = h[:i] + CSS + '\n' + h[i:]
+# Satzspiegel: Vorlagen ohne eigenes .tab-content-Padding (z. B. Rotstift-Vorlage mit .sec-inner)
+# bekommen denselben Innenabstand wie die übrigen Tabs (Frank, 2026-12-10).
+css = CSS
+if not re.search(r'\.tab-content\s*\{[^}]*padding', h):
+    m = re.search(r'\.sec-inner\s*\{[^}]*padding\s*:\s*([^;}]+)', h)
+    pad = m.group(1).strip() if m else '24px'
+    css = css.replace('/* REDEWENDUNGEN-TAB v1 */', '/* REDEWENDUNGEN-TAB v1 */\n#sec-redewendungen>.tab-content{padding:%s}' % pad)
+i = h.index('</head>'); h = h[:i] + css + '\n' + h[i:]
 i = h.rindex('</body>'); h = h[:i] + JS + '\n' + h[i:]
 open(pfad, 'w', encoding='utf-8').write(h)
 # Kontrolle Reihenfolge
